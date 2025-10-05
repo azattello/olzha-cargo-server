@@ -1,0 +1,5 @@
+{
+    "serverPort" : 3001,
+    "dbUrl": "mongodb+srv://azatabdykalli_db_user:HmuRVFhRgK8wx1Wn@olzha-cargo.xtsvib4.mongodb.net/?retryWrites=true&w=majority&appName=olzha-cargo",
+    "secretKey" : "mern-secret-key"
+}
